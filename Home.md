@@ -19,6 +19,8 @@ DeNovoTelomereMiner is built for POSIX systems and has been tested on Fedora, Ub
 
 # **Dependencies**
 
+Python 3.8 or greater
+
 [TeloPort20XX](https://github.com/TrStans606/TeloPort20xx) a fork of [TeloPort by Seth Baunach](https://github.com/sabaunach/TeloPort) 
 
 [Blast+ 2.11.0](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.11.0/) 
@@ -32,7 +34,7 @@ DeNovoTelomereMiner is built for POSIX systems and has been tested on Fedora, Ub
 ## Docker instructions for Linux, macOS and Windows
 1. Pull the image from Github
 ```bash
-docker pull ghcr.io/trstans606/denovotelomereminer:latest@sha256:82b6ad51a816c2d48e46b7289eaff1ab9e62b72ca5a145b021b2a5258f8034c2
+docker pull ghcr.io/trstans606/denovotelomereminer:latest
 ```
 
 2. Run the container
@@ -61,3 +63,37 @@ If for whatever reason the ghcr.io service goes down you can also use Docker to 
 ## Manual Installation
 
 For manual installation instructions check out the [Installation wiki](https://github.com/TrStans606/DeNovoTelomereMiner/wiki/Manual-Installation-Guide) guide
+
+## DeNovoTelomereMiner Usage
+
+### DeNovoTelomereMiner Command Line Arguments
+
+For this command line, only include the file name. The directory of each file type will be set in the config file.
+
+```bash
+python3 DeNovoTelomereMiner.py [-h] [-s S S] [-i I] -g G [-d D] [-t T] [-f [F ...]] [--cut CUT] [--simple] [--add [ADD ...]] [--config]
+```
+
+```-h```: show the help message and exits
+
+```-s S S```: The two separated raw read FASTQ files. This argument expects two file names separated by a space.
+
+```-i I```: The interleaved raw read FASTQ file. This option is mutually exclusive with -s.
+
+```-g G```: The name of the assembled genome FASTA file used for alignment. If simple mode is not used, options -g are required.
+
+```-d D```: The name of the directory where all output files will be placed. The name defaults to the name of the fasta file provided. Directory names must be unique and must not already exist.
+
+```-t T```: The foreward tel repeat you want to search for. Default is CCCTAA.
+
+```-f [F ...]```: List all of the seqeunce files you want removed from reads. Must be in fasta format. You can list any number of files.
+
+```--add [ADD ...]```: List all addition seqeunces files you want compared to the reads. All must be in fasta format.You can list any number of files.
+
+```--cut CUT```: The number of reads in a cluster before it is labeled a canidate de-novo. The default is five.
+
+```--simple```: Activates Simple mode, a step by step interactive input mode.
+
+```--config```: Allows the user to interactively alter the config file.
+
+

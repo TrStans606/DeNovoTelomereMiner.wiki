@@ -1,3 +1,17 @@
+# **Dependencies**
+
+Python 3.8 or greater
+
+[TeloPort20XX](https://github.com/TrStans606/TeloPort20xx) a fork of [TeloPort by Seth Baunach](https://github.com/sabaunach/TeloPort) 
+
+[Blast+ 2.11.0](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/2.11.0/) 
+
+[MUSCLE 3.8](https://drive5.com/muscle/downloads_v3.htm)
+
+[Mmseqs2](https://github.com/soedinglab/MMseqs2/)
+
+[Emboss 6.6.0](http://emboss.sourceforge.net/download/)
+
 # Manual Installation Guide
 ## 1. Setting up the Repository
 #### Linux & macOS

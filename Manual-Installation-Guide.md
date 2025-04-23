@@ -30,7 +30,7 @@ If you are unsure if you have an Intel or Arm-based Mac, then click on the Apple
 I would recommend creating a conda environment for this as it cleanly installs everything in one command, which can be uninstalled easily later. 
 
 ```shell
-conda create -n de_novo python=13.1 bioconda::blast bioconda::emboss bioconda::muscle bioconda::mmseqs2 conda-forge::pandas conda-forge::boost bioconda::samtools
+conda create -n de_novo python=3.12 bioconda::blast=2.16 bioconda::emboss=6.6 bioconda::muscle=5.3 bioconda::mmseqs2=17.b804f conda-forge::pandas=2.2 conda-forge::boost=1.85 bioconda::samtools=1.21
 ```
 
 ```shell
@@ -87,7 +87,7 @@ softwareupdate --install-rosetta
 2. Set up the Conda environment.
 
 ```shell
-conda create -n de_novo --platform osx-64 python=13.1 bioconda::blast bioconda::emboss bioconda::muscle bioconda::mmseqs2 conda-forge::pandas
+conda create -n de_novo --platform osx-64 python=3.12 bioconda::blast=2.16 bioconda::emboss=6.6 bioconda::muscle=5.3 bioconda::mmseqs2=17.b804f conda-forge::pandas=2.2 conda-forge::boost=1.85 bioconda::samtools=1.21
 ```
 
 ```shell
@@ -108,7 +108,7 @@ brew install boost
 Make sure this is done in the same conda environment used in step 2.
 
 ```shell
-conda install conda-forge::boost
+conda install conda-forge::boost=1.85
 ```
 
 ###### Installing Boost via Apt (Debian/Ubuntu/Linux Mint)

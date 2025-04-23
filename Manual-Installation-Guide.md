@@ -30,7 +30,7 @@ If you are unsure if you have an Intel or Arm-based Mac, then click on the Apple
 I would recommend creating a conda environment for this as it cleanly installs everything in one command, which can be uninstalled easily later. 
 
 ```shell
-conda create -n de_novo python=13.1 bioconda::blast bioconda::emboss bioconda::muscle bioconda::mmseqs2 conda-forge::pandas
+conda create -n de_novo python=13.1 bioconda::blast bioconda::emboss bioconda::muscle bioconda::mmseqs2 conda-forge::pandas conda-forge::boost bioconda::samtools
 ```
 
 ```shell
